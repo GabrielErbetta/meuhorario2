@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MeuHorário UFBA</title>
+  <meta name="description" content="O MeuHorário, simulador de matrícula da UFBA, foi encerrado. Conheça a história do projeto e as alternativas.">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Ruluko&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/images/logo.jpg" alt="MeuHorário UFBA">
+  </header>
+
+  <main>
+    <section>
+      <h1>O MeuHorário UFBA foi encerrado</h1>
+      <p>
+        A UFBA passou a usar o SIGAA no lugar do SIAC e o site precisaria passar por profundas mudanças para atender ao novo sistema.
+        Com o surgimento de novas iniciativas similares, o MeuHorário UFBA foi aposentado para dar espaço às novas gerações de estudantes.
+      </p>
+      <p>Obrigado a todo mundo que montou a grade por aqui!</p>
+    </section>
+
+    <section>
+      <h2>Onde montar sua grade agora</h2>
+      <ul class="alternatives">
+        <li>
+          <a href="https://cadee.netlify.app">CADEE</a> <span class="small">[<a href="https://github.com/ic-ufba/cadee-sistema">GitHub</a>]</span>
+          <p>Planejador de grade com seleção de turmas sincronizado ao SIGAA.</p>
+        </li>
+        <li>
+          <a href="https://cadee-api.app.ic.ufba.br/">SIGAA UFBA API</a> <span class="small">[<a href="https://github.com/ic-ufba/sigaa-ufba-api">GitHub</a>]</span>
+          <p>Para desenvolvedores: API e biblioteca Python para o SIGAA UFBA, mantidas pelo Instituto de Computação.</p>
+        </li>
+      </ul>
+      <p class="note">São projetos independentes, sem relação com o MeuHorário.</p>
+      <p class="note">Tem um projeto parecido e quer aparecer aqui, ou só quer entrar em contato? Fale comigo pelos <a href="#contact">links no rodapé</a>.</p>
+    </section>
+
+    <section>
+      <h2>Um pouco de história</h2>
+      <p>O MeuHorário original foi criado por Rodrigo Rocha em 2004, para ajudar estudantes da UFBA a planejar a matrícula de cada semestre.</p>
+      <p>
+        Em 2016, o MeuHorário 2, ou MeuHorário UFBA, foi criado por mim, Gabriel Erbetta, como uma nova versão da mesma ideia: escolher o curso, ver as disciplinas e seus pré-requisitos e montar a grade sem choque de horários.
+        O projeto foi criado para o meu TCC e eu o mantive no meu tempo livre, com atualizações mínimas, até 2025, quando a UFBA substituiu o SIAC pelo SIGAA.
+      </p>
+      <p>Você pode encontrar o TCC completo no repositório institucional da UFBA e o código original da aplicação no GitHub:</p>
+      <ul>
+        <li><a href="https://repositorio.ufba.br/items/c98f4b5e-3bc0-46d6-bfb1-b49a314acb65">MeuHorário 2: uma aplicação web para simulação de matrícula</a></li>
+        <li><a href="https://github.com/GabrielErbetta/meuhorario2">MeuHorário 2 no GitHub</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Galeria da saudade</h2>
+      <ul class="gallery">
+        <li><a href="assets/images/1_home.png"><img src="assets/images/1_home.png" alt="" loading="lazy"><span>Página inicial</span></a></li>
+        <li><a href="assets/images/2_area.png"><img src="assets/images/2_area.png" alt="" loading="lazy"><span>Cursos de uma área</span></a></li>
+        <li><a href="assets/images/3_curso.png"><img src="assets/images/3_curso.png" alt="" loading="lazy"><span>Página do curso</span></a></li>
+        <li><a href="assets/images/4_curriculo.png"><img src="assets/images/4_curriculo.png" alt="" loading="lazy"><span>Currículo e pré-requisitos</span></a></li>
+        <li><a href="assets/images/5_grade.png"><img src="assets/images/5_grade.png" alt="" loading="lazy"><span>Grade com conflito</span></a></li>
+        <li><a href="assets/images/6_modal_disciplina.png"><img src="assets/images/6_modal_disciplina.png" alt="" loading="lazy"><span>Turmas da disciplina</span></a></li>
+        <li><a href="assets/images/7_faq.png"><img src="assets/images/7_faq.png" alt="" loading="lazy"><span>Perguntas frequentes</span></a></li>
+        <li><a href="assets/images/8_contato.png"><img src="assets/images/8_contato.png" alt="" loading="lazy"><span>Contato</span></a></li>
+        <li><a href="assets/images/9_atualizando.png"><img src="assets/images/9_atualizando.png" alt="" loading="lazy"><span>Aviso de atualização</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Feito com carinho por Gabriel Erbetta © 2026</p>
+    <p><a href="https://github.com/GabrielErbetta/">GitHub</a> · <a href="https://br.linkedin.com/in/gabriel-erbetta">LinkedIn</a></p>
+    <p>Ainda sem relação oficial com a UFBA.</p>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Imagem ampliada">
+    <div class="image"><img alt=""></div>
+    <div class="controls">
+      <button type="button" data-step="-1" aria-label="Imagem anterior">←</button>
+      <p aria-live="polite"></p>
+      <button type="button" data-step="1" aria-label="Próxima imagem">→</button>
+      <button type="button" data-close aria-label="Fechar">×</button>
+    </div>
+  </dialog>
+
+  <script src="assets/lightbox.js"></script>
+</body>
+</html>

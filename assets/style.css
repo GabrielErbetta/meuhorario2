@@ -1,0 +1,105 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 18px/1.5 'Ruluko', sans-serif;
+  color: #424242;
+  background: #fff;
+}
+
+header, main {
+  width: min(100% - 40px, 1000px);
+  margin-inline: auto;
+}
+
+header {
+  padding: 40px 0 20px;
+  border-bottom: 1px solid #bbb;
+  text-align: center;
+}
+
+header img { max-width: 100%; height: auto; }
+
+section { margin: 40px 0; }
+
+section > p { max-width: 65ch; }
+
+h1, h2 { line-height: 1.2; margin: 0 0 12px; }
+h1 { font-size: 32px; }
+h2 { font-size: 24px; }
+
+a { color: #1469a8; }
+
+:focus-visible { outline: 3px solid #1469a8; outline-offset: 2px; }
+
+ul { list-style: none; margin: 0; padding: 0; }
+
+.alternatives {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.alternatives li { padding: 20px; background: #f2f2f2; }
+.alternatives a { font-size: 20px; font-weight: 600; }
+.alternatives .small, .alternatives .small a { font-size: 14px; font-weight: 400; }
+.alternatives .small { margin-left: 4px; }
+.alternatives p { margin: 4px 0 0; }
+
+.note { font-size: 16px; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 45%), 1fr));
+  gap: 20px;
+}
+
+.gallery a { display: block; color: inherit; font-size: 16px; text-decoration: none; }
+.gallery a:hover span { text-decoration: underline; }
+
+.gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+  border: 1px solid #ccc;
+  margin-bottom: 4px;
+}
+
+footer { padding: 24px 20px; background: #f2f2f2; text-align: center; font-size: 16px; }
+footer p { margin: 0; }
+
+dialog {
+  width: min(100vw - 24px, 1200px);
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 0;
+  background: #fff;
+  color: inherit;
+}
+
+dialog[open] { display: flex; flex-direction: column; }
+dialog::backdrop { background: rgb(0 0 0 / .75); }
+
+/* Prints muito altos rolam aqui dentro em vez de encolher */
+.image { flex: 1; min-height: 0; overflow: auto; text-align: center; }
+.image img { display: block; margin: auto; max-width: 100%; max-height: calc(100dvh - 90px); }
+.image img.tall { max-height: none; }
+
+.controls { display: flex; align-items: center; gap: 8px; padding: 8px; background: #f2f2f2; }
+.controls p { flex: 1; margin: 0; text-align: center; font-size: 16px; }
+
+button {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: #ddd;
+  color: inherit;
+  font: inherit;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+button:hover { background: #c5c5c5; }
